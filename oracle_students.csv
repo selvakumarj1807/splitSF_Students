@@ -1,0 +1,74 @@
+id,studentId,studentName,mobile,gmail,referBy,description,course,class_name,class_time,start_date,whatsappLink,date,join_date,leave_date,action,deleteReason,end_date
+102,SID03,Tamilselvan,6379789901,,,,Oracle,Oracle Batch 8,8:30 PM,12-03-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,15-07-2025 13:40,12-03-2025,,Active,,20-06-2025
+99,SID01,Gokul prasath M,7092630293,,,,Oracle,Oracle Batch 8,8:30 PM,12-03-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,11-07-2025 15:48,12-03-2025,,Active,,20-06-2025
+104,SID05,Kamalesh G,6383992884,,,,Oracle,Oracle Batch 8,8:30 PM,12-03-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,15-07-2025 13:44,12-03-2025,,Active,,20-06-2025
+100,SID02,muthu karuppu,6379120238,,,,Oracle,Oracle Batch 8,8:30 PM,12-03-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,15-07-2025 13:41,12-03-2025,,Active,,20-06-2025
+103,SID04,Gopinath.M,8489609878,,,,Oracle,Oracle Batch 8,8:30 PM,12-03-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,15-07-2025 13:44,12-03-2025,,Active,,20-06-2025
+18,SID01,MANIKANDAN,9344226932,,admin,Oracle Batch 8 & 9 Same whatsapp group.,Oracle,Oracle Batch 9,8:30 PM,10-04-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,11-07-2025 15:09,04-04-2025,,Active,,
+20,SID03,Tharani,7339643917,,admin,Oracle Batch 8 & 9 Same whatsapp group.,Oracle,Oracle Batch 9,8:30 PM,10-04-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,11-07-2025 15:09,04-04-2025,,Active,,
+22,SID04,Chandrika,7867846794,,admin,Oracle Batch 8 & 9 Same whatsapp group.,Oracle,Oracle Batch 9,8:30 PM,10-04-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,11-07-2025 15:09,04-04-2025,,Active,,
+19,SID02,ARULSELVI K,8110997716,,admin,Oracle Batch 8 & 9 Same whatsapp group.,Oracle,Oracle Batch 9,8:30 PM,10-04-2025,https://chat.whatsapp.com/BI6p4DJra5oDTU4G9Dmgxf,11-07-2025 15:09,04-04-2025,,Active,,
+27,SID05,Deepashalini Palamalai ,7418293964,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+25,SID03,Vignesh,8680841834,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,23-05-2025,Inactive,,05-08-2025
+26,SID04,Mathivathanan,9976933742,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+23,SID01,Surya ,8300975729,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+24,SID02,Deepak Roshan v,6381939295,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+32,SID010,Naveen Kumar,8825844973,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+31,SID09,krishna kumar,6369039460,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+30,SID08,Arathy,9809430258,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+29,SID07,Rathinavel,8248594356,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+28,SID06,Mohandoss R,8883444971,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+33,SID011,Deepanjali,6379564830,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+35,SID013,Aravind,9486052202,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+34,SID012,Sathish,7904675149,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+36,SID014,Prasanth,9080483113,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+37,SID015,Dharmaraj,8098878795,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+38,SID016,Ramkumar,9514936179,,,,Oracle,Oracle Batch 10,12:00 PM,15-04-2025,https://chat.whatsapp.com/HJQcqIb1FKP6OezEOI5sBW,13-10-2025 17:04,03-05-2025,,Active,,05-08-2025
+39,SID01,Vidya,8939540917,,,Change To Oracle Batch 12,Oracle,Oracle Batch 11,2:00 PM,14-05-2025,https://chat.whatsapp.com/Dy3U5kJOFy253CYhXmwPjo,08-07-2025 16:07,16-06-2025,,Active,,24-06-2025
+40,SID02,Menchu jones,9962100341,,,Change To Oracle Batch 12,Oracle,Oracle Batch 11,2:00 PM,14-05-2025,https://chat.whatsapp.com/Dy3U5kJOFy253CYhXmwPjo,08-07-2025 16:07,16-05-2025,,Active,,24-06-2025
+41,SID03,Krishna kumar ,8637497725,,,Change To Oracle Batch 12,Oracle,Oracle Batch 11,2:00 PM,14-05-2025,https://chat.whatsapp.com/Dy3U5kJOFy253CYhXmwPjo,08-07-2025 16:07,16-05-2025,,Active,,24-06-2025
+105,SID01,Lekhya Salva,6301574894,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+106,SID02,Aravind,8124341527,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+107,SID03,Ganesh,9603210160,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+108,SID04,Gopi Micca,9500562476,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+109,SID05,Haritha,6380975923,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+110,SID06,Dineshwar ,7892112109,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+111,SID07,Dhetchidha ,6382921858,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+112,SID08,Bharath,8096441465,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+113,SID09,Ajay,9791146014,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+114,SID010,Harshitha,8660812285,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+116,SID011,Sehu Ibrahim,8610813680,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,06-08-2025,,Active,,24-09-2025
+117,SID012,Janani ,7397307078,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,06-08-2025,,Active,,24-09-2025
+118,SID013,Hemnath BN,7871179953,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+120,SID015,Thamu,8870548779,,,,Oracle,Oracle Batch 13,7:00 PM,17-07-2025,https://chat.whatsapp.com/G7JVkD0FLJOBAh2TRwJyFd,10-10-2025 13:49,17-07-2025,,Active,,24-09-2025
+115,SID01,prabhakaran,9597590575,,,,Oracle,Oracle Batch 14,2:00 PM,05-08-2025,https://chat.whatsapp.com/IU6sT5JDoREDNlqiTKw1Y8,11-11-2025 12:16,05-08-2025,,Active,,04-11-2025
+133,SID04,Sivasubramaniyan,9444722848,,,,Oracle,Oracle Batch 14,2:00 PM,05-08-2025,https://chat.whatsapp.com/IU6sT5JDoREDNlqiTKw1Y8,11-11-2025 12:16,29-09-2025,,Active,,04-11-2025
+132,SID03,Kiran,9787796754,,,,Oracle,Oracle Batch 14,2:00 PM,05-08-2025,https://chat.whatsapp.com/IU6sT5JDoREDNlqiTKw1Y8,11-11-2025 12:16,29-09-2025,,Active,,04-11-2025
+129,SID02,vanjitha,9047414369,,,,Oracle,Oracle Batch 14,2:00 PM,05-08-2025,https://chat.whatsapp.com/IU6sT5JDoREDNlqiTKw1Y8,11-11-2025 12:16,24-09-2025,,Active,,04-11-2025
+127,SID03,deepika,9025561553,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,20-09-2025,,Active,,10-11-2025
+126,SID02,Shaik abdulkalam,7306979266,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,20-09-2025,,Active,,10-11-2025
+125,SID01,Arun kumar J,7604850189,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,20-09-2025,,Active,,10-11-2025
+128,SID04,AJAY YADAV,6382269101,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,20-09-2025,,Active,,10-11-2025
+131,SID06,Srikanth,6381848032,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,25-09-2025,,Active,,10-11-2025
+130,SID05,Surya Prakaash,8526422792,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,25-09-2025,,Active,,10-11-2025
+134,SID07,Gunaseelan,7010394971,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,30-09-2025,29-10-2025,Inactive,Move next batch,10-11-2025
+135,SID08,Nilofer Nisha,7358369275,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,30-09-2025,29-10-2025,Inactive,Move next batch,10-11-2025
+136,SID09,stan pravin,9944487033,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,13-10-2025,29-10-2025,Inactive,Move next batch,10-11-2025
+137,SID010,Nithya Prakash,8675162612,,,,Oracle,Oracle Batch 15,3:00 PM,10-09-2025,https://chat.whatsapp.com/KZI0DLmLr3jKRXv58tUeQx,11-11-2025 12:16,13-10-2025,29-10-2025,Inactive,Move next batch,10-11-2025
+138,SID01,Nilofer Nisha,7358369275,,,,Oracle,Oracle Batch 16,3:00 PM,29-10-2025,https://chat.whatsapp.com/BpY62cqdJFMEsZVZr0KtTL,01-11-2025 15:03,29-10-2025,,Active,,
+139,SID02,Nithya Prakash,8675162612,,,,Oracle,Oracle Batch 16,3:00 PM,29-10-2025,https://chat.whatsapp.com/BpY62cqdJFMEsZVZr0KtTL,01-11-2025 15:03,29-10-2025,,Active,,
+140,SID03,Stan Pravin,9944487033,,,,Oracle,Oracle Batch 16,3:00 PM,29-10-2025,https://chat.whatsapp.com/BpY62cqdJFMEsZVZr0KtTL,01-11-2025 15:03,29-10-2025,,Active,,
+141,SID04,Gunaseelan,7010394971,,,,Oracle,Oracle Batch 16,3:00 PM,29-10-2025,https://chat.whatsapp.com/BpY62cqdJFMEsZVZr0KtTL,01-11-2025 15:03,29-10-2025,,Active,,
+142,SID05,Hari ,8675505234,,,,Oracle,Oracle Batch 16,3:00 PM,29-10-2025,https://chat.whatsapp.com/BpY62cqdJFMEsZVZr0KtTL,01-11-2025 15:03,29-10-2025,,Active,,
+143,SID06,Jeeva ,9688994229,,,,Oracle,Oracle Batch 16,3:00 PM,29-10-2025,https://chat.whatsapp.com/BpY62cqdJFMEsZVZr0KtTL,01-11-2025 15:03,29-10-2025,,Active,,
+150,SID01,Ashok ,9025001212,,,,Oracle,Oracle Batch 17,2:00 PM,11-11-2025,https://chat.whatsapp.com/BtVymSoRV2K0wDx6EMgfJw,11-11-2025 12:38,11-11-2025,,Active,,
+151,SID02,Karthi ,8667354557,,,,Oracle,Oracle Batch 17,2:00 PM,11-11-2025,https://chat.whatsapp.com/BtVymSoRV2K0wDx6EMgfJw,11-11-2025 12:39,11-11-2025,,Active,,
+152,SID03,Prem Kumar,9597800173,,,,Oracle,Oracle Batch 17,2:00 PM,11-11-2025,https://chat.whatsapp.com/BtVymSoRV2K0wDx6EMgfJw,11-11-2025 12:40,11-11-2025,,Active,,
+153,SID04,Ramesh Raj,6374103850,,,,Oracle,Oracle Batch 17,2:00 PM,11-11-2025,https://chat.whatsapp.com/BtVymSoRV2K0wDx6EMgfJw,11-11-2025 12:41,11-11-2025,,Active,,
+154,SID05,Santhosh Kumar,6374491854,,,,Oracle,Oracle Batch 17,2:00 PM,11-11-2025,https://chat.whatsapp.com/BtVymSoRV2K0wDx6EMgfJw,11-11-2025 12:41,11-11-2025,,Active,,
+155,SID06,Swetha ,8667553531,,,,Oracle,Oracle Batch 17,2:00 PM,11-11-2025,https://chat.whatsapp.com/BtVymSoRV2K0wDx6EMgfJw,11-11-2025 12:42,11-11-2025,,Active,,
+156,SID07,Naresh Kumar,86678 51380,,,,Oracle,Oracle Batch 17,2:00 PM,11-11-2025,https://chat.whatsapp.com/BtVymSoRV2K0wDx6EMgfJw,11-11-2025 12:44,11-11-2025,,Active,,
+160,SID01,Yeswanth ,9360475436,,,,Oracle,Oracle Batch 18,5:00 PM,15-11-2025,https://chat.whatsapp.com/DuBUyOf8gx4KjPMpWT8Plz,15-11-2025 17:02,15-11-2025,,Active,,
+161,SID02,Sanjay ,7010233241,,,,Oracle,Oracle Batch 18,5:00 PM,15-11-2025,https://chat.whatsapp.com/DuBUyOf8gx4KjPMpWT8Plz,15-11-2025 18:21,15-11-2025,,Active,,
+162,SID03,Dinesh kumar M,8682863547,,,,Oracle,Oracle Batch 18,5:00 PM,15-11-2025,https://chat.whatsapp.com/DuBUyOf8gx4KjPMpWT8Plz,17-11-2025 14:55,17-11-2025,,Active,,
+166,SID04,Rahul,6383840354,,,,Oracle,Oracle Batch 18,5:00 PM,15-11-2025,https://chat.whatsapp.com/DuBUyOf8gx4KjPMpWT8Plz,20-11-2025 20:00,20-11-2025,,Active,,

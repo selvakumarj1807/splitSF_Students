@@ -1,0 +1,70 @@
+id,studentId,studentName,mobile,gmail,referBy,description,course,class_name,class_time,start_date,whatsappLink,date,join_date,leave_date,action,deleteReason,end_date
+42,SID01,Sindhu,9345888534,,,Change Whatsapp Group Link. Admin - magesh anna,Python,Python Batch 1,10:00 AM,07-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:33,07-01-2025,,Active,,24-04-2025
+43,SID02,Muthu Kumaran,9384633370,,,Change Whatsapp Group Link. Admin - magesh anna,Python,Python Batch 1,10:00 AM,07-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:33,07-01-2025,,Active,,24-04-2025
+44,SID03,Gopi,9500562476,,,Change Whatsapp Group Link. Admin - magesh anna,Python,Python Batch 1,10:00 AM,07-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:33,07-01-2025,,Active,,24-04-2025
+45,SID04,Nithish,9384230572,,,Change Whatsapp Group Link. Admin - magesh anna,Python,Python Batch 1,10:00 AM,07-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:33,07-01-2025,,Active,,24-04-2025
+46,SID01,Bala Prathyusha,7095063767,,,Change Whatsapp Group Link. Admin - Skillfortz,Python,Python Batch 2,5:00 PM,20-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:32,20-01-2025,,Active,,27-05-2025
+47,SID02,Harish,6382647819,,,Change Whatsapp Group Link. Admin - Skillfortz,Python,Python Batch 2,5:00 PM,20-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:32,20-01-2025,,Active,,27-05-2025
+48,SID03,Mohammad shameer,6381992622,,,Change Whatsapp Group Link. Admin - Skillfortz,Python,Python Batch 2,5:00 PM,20-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:32,20-01-2025,,Active,,27-05-2025
+49,SID04,Pravinraj,8148440204,,,Change Whatsapp Group Link. Admin - Skillfortz,Python,Python Batch 2,5:00 PM,20-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:32,20-01-2025,,Active,,27-05-2025
+50,SID05,Priya Dharshini,9025586670,,,Change Whatsapp Group Link. Admin - Skillfortz,Python,Python Batch 2,5:00 PM,20-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:32,20-01-2025,,Active,,27-05-2025
+51,SID06,Josuva,8248965345,,,Change Whatsapp Group Link. Admin - Skillfortz,Python,Python Batch 2,5:00 PM,20-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:32,20-01-2025,,Active,,27-05-2025
+52,SID07,Rahul,6383840354,,,Change Whatsapp Group Link. Admin - Skillfortz,Python,Python Batch 2,5:00 PM,20-01-2025,https://chat.whatsapp.com/KKDnk3nM9JyLOskG4zxWaB,11-07-2025 15:32,20-01-2025,,Active,,27-05-2025
+53,SID01,Harish V,9092528246,,,,Python,Python Batch 3,10:00 AM,17-02-2025,https://chat.whatsapp.com/FpmNwsIyl1E2VQ6YxY0r8c,08-07-2025 16:26,17-02-2025,,Active,,03-06-2025
+54,SID02,Yogesh,9159636577,,,,Python,Python Batch 3,10:00 AM,17-02-2025,https://chat.whatsapp.com/FpmNwsIyl1E2VQ6YxY0r8c,08-07-2025 16:27,17-02-2025,,Active,,03-06-2025
+55,SID03,Saravanan,8056246234,,,,Python,Python Batch 3,10:00 AM,17-02-2025,https://chat.whatsapp.com/FpmNwsIyl1E2VQ6YxY0r8c,08-07-2025 16:27,17-02-2025,,Active,,03-06-2025
+56,SID04,Madhu ,9843062205,,,,Python,Python Batch 3,10:00 AM,17-02-2025,https://chat.whatsapp.com/FpmNwsIyl1E2VQ6YxY0r8c,08-07-2025 16:28,17-02-2025,,Active,,03-06-2025
+57,SID05,Ananth S,6385556547,,,,Python,Python Batch 3,10:00 AM,17-02-2025,https://chat.whatsapp.com/FpmNwsIyl1E2VQ6YxY0r8c,08-07-2025 16:29,17-02-2025,,Active,,03-06-2025
+58,SID06,sangeetha,9344312235,,,,Python,Python Batch 3,10:00 AM,17-02-2025,https://chat.whatsapp.com/FpmNwsIyl1E2VQ6YxY0r8c,08-07-2025 16:29,17-02-2025,,Active,,03-06-2025
+59,SID01,Suresh,95664 33593,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+60,SID02,Kowsalya,9790759716,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+61,SID03,Tharun,9171524503,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+62,SID04,vishwa,6369503460,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+63,SID05,Keith,6382120727,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+64,SID06,Prasanna,9791743280,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+65,SID07,Ayyanar,9655864785,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+66,SID08,Divya,6379769668,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+67,SID09,Dilip ,9345320359,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+68,SID010,Mithun,8892082422,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+69,SID011,Irshad,9789261630,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+70,SID012,Aarthy,8838555658,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+74,SID013,Russo,8667384036,,,,Python,Python Batch 4,11:00 AM,02-04-2025,https://chat.whatsapp.com/CdBer0LJqJG6OEUpZBcdTY,10-10-2025 13:51,02-04-2025,,Active,,12-08-2025
+75,SID01,Bathri Nath,8056713494,,,Python Batch 5 Start at 7.30. After add this 11 am Python Batch 4,Python,Python Batch 5,11:00 AM,15-04-2025,https://chat.whatsapp.com/CoANoIh1jcw9d8Z29lM6KB,10-10-2025 13:51,15-04-2025,,Active,,12-08-2025
+76,SID02,BHARATHIRAJA.R,6384619618,,,Python Batch 5 Start at 7.30. After add this 11 am Python Batch 4,Python,Python Batch 5,11:00 AM,15-04-2025,https://chat.whatsapp.com/CoANoIh1jcw9d8Z29lM6KB,10-10-2025 13:51,15-04-2025,,Active,,12-08-2025
+77,SID03,desappriyan,8695513113,,,Python Batch 5 Start at 7.30. After add this 11 am Python Batch 4,Python,Python Batch 5,11:00 AM,15-04-2025,https://chat.whatsapp.com/CoANoIh1jcw9d8Z29lM6KB,10-10-2025 13:51,15-04-2025,,Active,,12-08-2025
+78,SID04,thiyagu,7010809761,,,Python Batch 5 Start at 7.30. After add this 11 am Python Batch 4,Python,Python Batch 5,11:00 AM,15-04-2025,https://chat.whatsapp.com/CoANoIh1jcw9d8Z29lM6KB,10-10-2025 13:51,15-04-2025,,Active,,12-08-2025
+79,SID05,Raguraman,9159814922,,,Python Batch 5 Start at 7.30. After add this 11 am Python Batch 4,Python,Python Batch 5,11:00 AM,15-04-2025,https://chat.whatsapp.com/CoANoIh1jcw9d8Z29lM6KB,10-10-2025 13:51,15-04-2025,,Active,,12-08-2025
+80,SID06,Ram prabhu,9790450597,,,Python Batch 5 Start at 7.30. After add this 11 am Python Batch 4,Python,Python Batch 5,11:00 AM,15-04-2025,https://chat.whatsapp.com/CoANoIh1jcw9d8Z29lM6KB,10-10-2025 13:51,15-04-2025,,Active,,12-08-2025
+81,SID01,Raja Mohamad,7010963769,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+82,SID02,Parimala,9791977193,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+83,SID03,Priya Dharshini,9342879381,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+84,SID04,Pratheep,6381179227,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+85,SID05,Srinivasan,6383136779,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+86,SID06,Yuvaraj,6383330509,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,14-08-2025,Inactive,,21-08-2025
+87,SID07,Meialagar,9994077580,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+88,SID08,Praveen kumar,6380510544,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+89,SID09,sanjeev,9884934005,,,First Batch time is 5 PM. Then After Cunduct 6 PM,Python,Python Batch 6,6:00 PM,12-05-2025,https://chat.whatsapp.com/IuFMRo0gG99AhF2PRCzwLb,10-10-2025 13:53,12-05-2025,,Active,,21-08-2025
+90,SID01,Bharath B,6381199263,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+91,SID02,Vishnu,9176071577,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+92,SID03,Priyan,9698986488,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+93,SID04,Charan,8179261977,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+94,SID05,Amarish,7708457086,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+95,SID06,Sabarish PS,9841990413,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+96,SID07,Angel Mercy,7092419645,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+97,SID08,Vembu,95669 75342,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,03-06-2025,,Active,,27-09-2025
+98,SID09,Suriya,8270085401,,,,Python,Python Batch 7,10:00 AM,03-06-2025,https://chat.whatsapp.com/JfkdzuG0KYALH1mAuh8pq7,10-10-2025 13:54,05-07-2025,,Active,,27-09-2025
+121,SID01,Vishnu,9789687204,,,,Python,Python Batch 9,11:00 AM,16-09-2025,https://chat.whatsapp.com/FUTtE0K4mWEDmF3qJdjXIA,18-11-2025 22:12,16-09-2025,,Active,,18-11-2025
+122,SID02,Sakthivel,6381895879,,,,Python,Python Batch 9,11:00 AM,16-09-2025,https://chat.whatsapp.com/FUTtE0K4mWEDmF3qJdjXIA,18-11-2025 22:12,16-09-2025,,Active,,18-11-2025
+123,SID03,JOHNREHAN,8056501249,,,,Python,Python Batch 9,11:00 AM,16-09-2025,https://chat.whatsapp.com/FUTtE0K4mWEDmF3qJdjXIA,18-11-2025 22:12,16-09-2025,,Active,,18-11-2025
+124,SID04,Sudharsan,7200172790,,,,Python,Python Batch 9,11:00 AM,16-09-2025,https://chat.whatsapp.com/FUTtE0K4mWEDmF3qJdjXIA,18-11-2025 22:12,18-09-2025,20-09-2025,Inactive,Spoke Yogi anna,18-11-2025
+144,SID01,Eswaran,7695815282,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,04-11-2025 10:06,04-11-2025,,Active,,
+145,SID02,Ashik ,7094284363,,,want to change after 1pm,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,13-11-2025 16:28,04-11-2025,,Active,,
+146,SID03,Udhaya ,6369329078,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,04-11-2025 10:08,04-11-2025,,Active,,
+147,SID04,Sudharsan,7200172790,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,04-11-2025 10:08,04-11-2025,,Active,,
+148,SID05,Antony,8870952040,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,04-11-2025 10:10,04-11-2025,,Active,,
+149,SID06,Jensi,9994790299,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,06-11-2025 18:27,06-11-2025,,Active,,
+157,SID07,Kaleesh,9787650018,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,11-11-2025 16:23,11-11-2025,,Active,,
+158,SID08,Kirbahar,8610435290,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,13-11-2025 11:50,13-11-2025,,Active,,
+159,SID09,Divya Bharathi,93428 89720,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,14-11-2025 12:22,14-11-2025,,Active,,
+165,SID010,Manikanda Prabhu,6374527052,,,,Python,Python Batch 10,10:00 AM,04-11-2025,https://chat.whatsapp.com/LowU1iGflHOCrQoVMbSUUl?mode=wwt,18-11-2025 11:30,18-11-2025,,Active,,
+164,SID01,Thamilarasan,8754960614,,,,Python,Python Batch 11,7:00 PM,17-11-2025,https://chat.whatsapp.com/GY2YQPaJrjPGVau0OrUrOj,17-11-2025 20:00,17-11-2025,,Active,,
